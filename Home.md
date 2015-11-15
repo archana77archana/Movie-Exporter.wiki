@@ -1,7 +1,8 @@
 # MOVIE AGGREGATOR
 ***
 
-* A console based application that accepts movie details like Name, Run Time, Language, Lead Actor and Genre and exports these details into  any format that the user asks for.
+
+A console based application that accepts movie details like Name, Run Time, Language, Lead Actor and Genre and exports these details into  any format that the user asks for.
 
 ### [ Features]
 
