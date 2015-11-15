@@ -14,7 +14,7 @@ Then run it using
 
 * Select the input method required and enter the class name of plugin as listed
 
-→ Then after entering the input required, choose the output plugin and enter the name of the class of respective plugin
+* Then after entering the input required, choose the output plugin and enter the name of the class of respective plugin
 
 ### [ Implementation Details ]
 
